@@ -1,0 +1,40 @@
+﻿  main.cpp
+C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(47,19): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(47,19):
+      the template instantiation context (the oldest one first) is
+          C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\main.cpp(363,25):
+          see reference to class template instantiation 'MinPriorityQueue<char>' being compiled
+          C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(44,7):
+          while compiling class template member function 'void MinPriorityQueue<char>::push(T,int)'
+          with
+          [
+              T=char
+          ]
+              C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\main.cpp(366,9):
+              see the first reference to 'MinPriorityQueue<char>::push' in 'main'
+  
+C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(48,22): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(37,16): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(37,16):
+      the template instantiation context (the oldest one first) is
+          C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(35,6):
+          while compiling class template member function 'int MinPriorityQueue<char>::size(void)'
+              C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\main.cpp(365,2):
+              see the first reference to 'MinPriorityQueue<char>::size' in 'main'
+  
+C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(70,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+      C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(70,12):
+      the template instantiation context (the oldest one first) is
+          C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(68,7):
+          while compiling class template member function 'void MinPriorityQueue<char>::bubble_down(int)'
+              C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\minpriorityqueue.h(131,14):
+              see the first reference to 'MinPriorityQueue<char>::bubble_down' in 'MinPriorityQueue<char>::pop'
+              C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\HomeworkMinHeap\main.cpp(382,8):
+              see the first reference to 'MinPriorityQueue<char>::pop' in 'main'
+  
+  HomeworkMinHeap.vcxproj -> C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\HomeworkMinHeap\x64\Debug\HomeworkMinHeap.exe

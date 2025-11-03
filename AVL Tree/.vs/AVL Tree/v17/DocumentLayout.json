@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\T14 Gen 2\\source\\repos\\LittleCoyote964\\AlgorithmsDataStructures\\AVL Tree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50F5A975-3321-496A-9D07-6531DDEDA95A}|AVL Tree\\AVL Tree.vcxproj|C:\\Users\\T14 Gen 2\\source\\repos\\LittleCoyote964\\AlgorithmsDataStructures\\AVL Tree\\AVL Tree\\AVLTREE.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{50F5A975-3321-496A-9D07-6531DDEDA95A}|AVL Tree\\AVL Tree.vcxproj|solutionrelative:AVL Tree\\AVLTREE.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AVLTREE.cpp",
+              "DocumentMoniker": "C:\\Users\\T14 Gen 2\\source\\repos\\LittleCoyote964\\AlgorithmsDataStructures\\AVL Tree\\AVL Tree\\AVLTREE.cpp",
+              "RelativeDocumentMoniker": "AVL Tree\\AVLTREE.cpp",
+              "ToolTip": "C:\\Users\\T14 Gen 2\\source\\repos\\LittleCoyote964\\AlgorithmsDataStructures\\AVL Tree\\AVL Tree\\AVLTREE.cpp",
+              "RelativeToolTip": "AVL Tree\\AVLTREE.cpp",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAowGsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T17:07:12.4Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

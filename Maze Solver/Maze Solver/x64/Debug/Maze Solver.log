@@ -1,0 +1,4 @@
+﻿  solve.cpp
+C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\Maze Solver\Maze Solver\solve.cpp(43,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\Maze Solver\Maze Solver\solve.cpp(44,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Maze Solver.vcxproj -> C:\Users\T14 Gen 2\source\repos\LittleCoyote964\AlgorithmsDataStructures\Maze Solver\x64\Debug\Maze Solver.exe
